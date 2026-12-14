@@ -6,7 +6,7 @@
 #
 babel==2.19.0
     # via mkdocs-material
-backrefs==8.3.1
+backrefs==8.3.2
     # via mkdocs-material
 bracex==3.2.4
     # via wcmatch

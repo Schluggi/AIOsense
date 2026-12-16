@@ -88,5 +88,5 @@ urllib3==2.8.1
     # via requests
 watchdog==7.1.1
     # via mkdocs
-wcmatch==13.0
+wcmatch==13.0.1
     # via mkdocs-awesome-pages-plugin

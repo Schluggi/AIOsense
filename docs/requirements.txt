@@ -8,7 +8,7 @@ babel==2.19.0
     # via mkdocs-material
 backrefs==8.3.3
     # via mkdocs-material
-bracex==3.3
+bracex==3.4
     # via wcmatch
 certifi==2026.11.20
     # via requests

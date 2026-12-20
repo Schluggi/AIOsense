@@ -68,7 +68,7 @@ platformdirs==4.16.0
     # via mkdocs-get-deps
 pygments==2.21.0
     # via mkdocs-material
-pymdown-extensions==14.0
+pymdown-extensions==14.0.1
     # via mkdocs-material
 python-dateutil==4.0.0
     # via ghp-import

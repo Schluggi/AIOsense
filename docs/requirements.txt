@@ -66,7 +66,7 @@ pathspec==0.12.1
     # via mkdocs
 platformdirs==4.16.0
     # via mkdocs-get-deps
-pygments==2.21.0
+pygments==2.21.1
     # via mkdocs-material
 pymdown-extensions==14.0.1
     # via mkdocs-material
